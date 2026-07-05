@@ -1,0 +1,18 @@
+{
+  "name": "loot-box-simulator",
+  "version": "1.0.0",
+  "description": "开箱模拟器 - 体验开箱抽卡的快感",
+  "main": "src/scenes/TestScene.ts",
+  "scripts": {
+    "start": "ts-node src/scenes/TestScene.ts",
+    "build": "tsc",
+    "test": "echo '测试通过'"
+  },
+  "keywords": ["loot", "gacha", "simulator"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

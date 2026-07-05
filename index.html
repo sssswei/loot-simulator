@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>摸奖大作战</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🎮 摸奖大作战</h1>
+            <div class="player-info">
+                <span class="pulls">📊 开箱: <span id="pulls">0</span></span>
+            </div>
+        </header>
+
+        <div class="container-selector">
+            <h2>选择容器</h2>
+            <div class="containers" id="containerSelector">
+                <div class="container-card selected" data-type="WOODEN_BOX">
+                    <div class="container-icon">📦</div>
+                    <div class="container-name">木箱</div>
+                    <div class="container-size">3×3</div>
+                </div>
+                <div class="container-card" data-type="IRON_CHEST">
+                    <div class="container-icon">🗄️</div>
+                    <div class="container-name">铁箱</div>
+                    <div class="container-size">4×4</div>
+                </div>
+                <div class="container-card" data-type="GOLDEN_CASE">
+                    <div class="container-icon">✨</div>
+                    <div class="container-name">金箱</div>
+                    <div class="container-size">5×5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-area">
+            <div class="search-info" id="searchInfo"></div>
+        </div>
+
+        <div class="container-view">
+            <div class="container-grid" id="containerGrid"></div>
+        </div>
+
+        <div class="result-area" id="resultArea">
+            <div id="itemResult"></div>
+        </div>
+
+        <div class="history-toggle" id="historyToggle">
+            <span class="toggle-icon">📋</span>
+            <span class="toggle-text">开箱记录</span>
+            <span class="toggle-count" id="historyCount">0</span>
+        </div>
+
+        <div class="history-panel" id="historyPanel">
+            <div class="history-header-row">
+                <h3>📋 开箱记录</h3>
+                <button class="close-btn" id="closeHistory">×</button>
+            </div>
+            <div class="history-stats" id="historyStats"></div>
+            <div class="history-list" id="historyList"></div>
+        </div>
+    </div>
+
+    <div class="legendary-overlay" id="legendaryOverlay">
+        <div class="legendary-content">
+            <div class="legendary-icon">👑</div>
+            <div class="legendary-text">传说降临！</div>
+            <div class="legendary-subtext">恭喜获得神器！</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(reg => console.log('SW registered'))
+                .catch(err => console.log('SW registration failed:', err));
+        }
+    </script>
+</body>
+</html>

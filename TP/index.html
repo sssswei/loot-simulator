@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灰色圆环图标</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #f0f0f0;
+    }
+    
+    .ring-container {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+    
+    .ring {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        #333333 0deg,
+        #444444 45deg,
+        #555555 90deg,
+        #666666 135deg,
+        #777777 180deg,
+        #888888 225deg,
+        #999999 270deg,
+        #aaaaaa 315deg,
+        #bbbbbb 360deg
+      );
+      filter: blur(0px);
+      position: relative;
+    }
+    
+    .ring::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      border-radius: 50%;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="ring-container">
+    <div class="ring"></div>
+  </div>
+</body>
+</html>

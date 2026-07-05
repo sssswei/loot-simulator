@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PWA
+sw.js  # Service Worker 如有自动生成
+
+# Python (如有)
+__pycache__/
+*.py[cod]
+
+# 日志
+*.log
